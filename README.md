@@ -1,4 +1,4 @@
-# ByteMind · Chat AI Portfolio
+# ByteMind · Chat AI Portfolio ()
 
 เว็บแอป Portfolio ของกลุ่ม ที่ผู้เยี่ยมชมพูดคุยกับ AI เพื่อถามเรื่องราว ผลงาน และทักษะของกลุ่มและสมาชิกแต่ละคนได้
 
