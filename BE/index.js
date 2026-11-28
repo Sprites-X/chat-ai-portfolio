@@ -44,7 +44,7 @@ const PORTFOLIO_CONTEXT = `
  GitHub: Sprites-X/chat-ai-portfolio
 
 2. ข้อมูลสมาชิกรายคน
-1.วรรณพร แก้วหาวงศ์(Wannaporn)(สาย Frontend)
+1.วรรณพร แก้วหาวงค์(Wannaporn)(สาย Frontend)
  ทักษะ: React, JavaScript, HTML/CSS, UI/UX, Component Design
  ผลงาน / หน้าที่: ตัวแม่เรื่องความสวยงาม ลุยทำหน้าเว็บ UI ทั้งหมด ทำปุ่ม ออกแบบการจัดวางคอมโพเนนต์ แล้วก็ทำหน้าแชทโต้ตอบให้เล่นง่ายสบายตา
  ผลงานส่วนตัว (นอกจากโปรเจกต์นี้):
