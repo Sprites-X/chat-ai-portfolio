@@ -239,7 +239,7 @@ export default function Os({ query }) {
           <div className="mb-left">
             <Link className="mb-btn" to="/room">← ห้อง</Link>
             <button className="mb-btn mb-brand" type="button" onClick={() => setLauncher(true)} aria-haspopup="dialog">
-              <span className="os-mark" aria-hidden="true" />ByteMind OS
+              <span className="os-mark" aria-hidden="true" />ByteMind SOS
             </button>
             <button className="mb-btn hide-m" type="button" onClick={tile}>จัดหน้าต่าง</button>
             <button className="mb-btn hide-m" type="button" onClick={reboot}>รีบูต</button>
